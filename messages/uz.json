@@ -1,0 +1,234 @@
+{
+  "Navbar": {
+    "home": "Asosiy",
+    "projects": "Loyihalar",
+    "experience": "Tajriba",
+    "skills": "Ko'nikmalar",
+    "about": "Men haqimda",
+    "contact": "Aloqa",
+    "resume": "Rezyume"
+  },
+  "Hero": {
+    "greeting": "Salom, Men",
+    "role": "Full-Stack Dasturchi",
+    "subroles": ["Premium UI Engineer", "Backend me'mori", "Sun'iy intellekt ishqibozi"],
+    "description": "Noyob vizual ko'rinish va yuqori unumdorlikka ega premium veb-ilovalarni yarataman. Linear, Apple va Stripe darajasidagi UI/UX dizayn va mukammal arxitektura uyg'unligi.",
+    "viewProjects": "Loyihalarni ko'rish",
+    "downloadCV": "CV yuklab olish",
+    "contactMe": "Aloqa"
+  },
+  "About": {
+    "title": "Men haqimda",
+    "subtitle": "Kreativlik va Texnologiya uyg'unligi",
+    "bio": "Men Nurbek Burkhanoff, murakkab muammolarni yechish va foydalanuvchilarni hayratda qoldiradigan interfeyslarni qurishga ishtiyoqmand Senior Full-Stack muhandisman. 5 yildan ortiq tajribam davomida men arxitektura dizayni, kengaytiriladigan tizimlar va mukammal piksel-piksel interfeyslarni yaratish ustida ishladim. Har bir loyiha men uchun san'at asari va texnik mukammallik chorlovidir.",
+    "goalsTitle": "Karyera maqsadlari",
+    "goals": "Yirik va yuklamasi yuqori bo'lgan tizimlarni loyihalash, sun'iy intellekt integratsiyasini chuqurlashtirish hamda interaktiv 3D va animatsion interfeyslarni yangi bosqichga olib chiqish.",
+    "stats": {
+      "experience": "Yillik tajriba",
+      "projects": "Muvaffaqiyatli loyihalar",
+      "coffee": "Litr qahva",
+      "repos": "GitHub repolari"
+    }
+  },
+  "Skills": {
+    "title": "Ko'nikmalar",
+    "subtitle": "Men ishlatadigan texnologiyalar va vositalar",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Ma'lumotlar bazasi",
+    "cloud": "Bulutli texnologiyalar",
+    "devops": "DevOps",
+    "ai": "AI & Innovatsiyalar",
+    "tools": "Vositalar"
+  },
+  "Experience": {
+    "title": "Tajriba",
+    "subtitle": "Professional yo'lim va erishgan natijalarim",
+    "present": "Hozirgacha",
+    "jobs": [
+      {
+        "company": "NextGen Solutions",
+        "position": "Lead Full-Stack Dasturchi",
+        "dates": "2024 - Hozirgacha",
+        "description": "Kengaytiriladigan mikroservis arxitekturalarini loyihalash. Frontend tezligini 40% ga oshirish va server yuklamasini optimallashtirish. Next.js va FastAPI texnologiyalarini joriy etish.",
+        "stack": ["Next.js 15", "React 19", "FastAPI", "PostgreSQL", "Docker", "AWS"]
+      },
+      {
+        "company": "Apex Development",
+        "position": "Senior Frontend muhandisi",
+        "dates": "2022 - 2024",
+        "description": "Framer Motion va GSAP animatsiyalariga boy bo'lgan murakkab dashboardlar yaratish. Stripe to'lov tizimlarini integratsiya qilish va sayt unumdorligini Lighthouse bo'yicha 100 ballga yetkazish.",
+        "stack": ["React", "TypeScript", "TailwindCSS", "Framer Motion", "GSAP", "Prisma"]
+      },
+      {
+        "company": "Software Lab",
+        "position": "Junior / Mid Full-Stack Dasturchi",
+        "dates": "2020 - 2022",
+        "description": "API interfeyslarini ishlab chiqish va ma'lumotlar bazasini optimallashtirish. Responsive veb-saytlar va boshqaruv panellarini integratsiya qilish.",
+        "stack": ["React", "Node.js", "Express", "MongoDB", "TailwindCSS"]
+      }
+    ]
+  },
+  "Projects": {
+    "title": "Loyihalar",
+    "subtitle": "Texnik va vizual mukammallikka erishgan ishlarim",
+    "github": "Kod",
+    "demo": "Jonli efir",
+    "details": "Batafsil",
+    "challenges": "Qiyinchiliklar",
+    "solutions": "Yechimlar",
+    "features": "Xususiyatlari",
+    "architecture": "Arxitektura",
+    "tech": "Texnologiyalar",
+    "related": "O'xshash loyihalar",
+    "items": {
+      "1": {
+        "title": "Aura Luxury Dashboard",
+        "description": "Moliya va kripto-tizimlar uchun Apple darajasidagi interfeysga ega, real-vaqt ma'lumotlar tahlili paneli.",
+        "features": ["Real-vaqtli WebSocket grafiklari", "Yuqori darajadagi xavfsizlik", "Ko'p valyutali Stripe tranzaksiyalari", "Glassmorphism animatsiyalari"],
+        "challenges": "Grafiklar renderlanishida ma'lumotlar oqimi katta bo'lganda interfeys qotib qolishi.",
+        "solutions": "React compiler va Canvas-ga asoslangan grafik renderlash kutubxonalaridan foydalanib, unumdorlik 60% ga oshirildi.",
+        "architecture": "Next.js server-side render va Redis kesh-tizimi yordamida yuklama kamaytirildi."
+      },
+      "2": {
+        "title": "NeuralScribe AI",
+        "description": "Yozuvchilar va kontent-meykerlar uchun ChatGPT va Claude API'lariga asoslangan premium yordamchi.",
+        "features": ["Matnlarni aqlli tahrirlash", "AI ovozli yozib olish", "Shaxsiy shablonlar arxivi", "Hujjatlar kollaboratsiyasi"],
+        "challenges": "Katta matnlarni qayta ishlashda va foydalanuvchilar oqimida API javobi sekinlashishi.",
+        "solutions": "FastAPI oqimli javoblar (streaming responses) va PostgreSQL keshlaridan foydalanib javob vaqti minimallashtirildi.",
+        "architecture": "FastAPI, Next.js, OpenAI API va Docker konteynerlaridan iborat microservislar."
+      },
+      "3": {
+        "title": "Stripe-like Commerce Platform",
+        "description": "Raqamli mahsulotlar sotuvi uchun minimalist, yuqori darajada himoyalangan va tezkor elektron tijorat platformasi.",
+        "features": ["Bir klik orqali to'lov", "Fakturalarni avtomatik shakllantirish", "Drizzle ORM va PostgreSQL integratsiyasi", "Analitika paneli"],
+        "challenges": "Ko'plab to'lovlar bir vaqtda sodir bo'lganda tranzaksiyalar xavfsizligini ta'minlash.",
+        "solutions": "PostgreSQL ACID tranzaksiyalari va Drizzle orqali optimallashtirilgan so'rovlar yozildi.",
+        "architecture": "Serverless Next.js, Edge Functions va Vercel deployment."
+      }
+    }
+  },
+  "Services": {
+    "title": "Xizmatlar",
+    "subtitle": "Sizning biznesingiz uchun premium yechimlar",
+    "items": [
+      {
+        "title": "Premium Veb-ishlab chiqish",
+        "description": "Eng so'nggi Next.js va React texnologiyalari yordamida tezkor, xavfsiz va SEO optimallashtirilgan veb-ilovalarni yaratish."
+      },
+      {
+        "title": "Premium UI/UX muhandisligi",
+        "description": "Framer Motion va GSAP yordamida interaktiv, ravon va Apple-dizayn darajasidagi foydalanuvchi interfeyslarini loyihalash."
+      },
+      {
+        "title": "Backend va API loyihalash",
+        "description": "FastAPI va Node.js platformalarida kengaytiriladigan, yuqori yuklamalarga chidamli API va ma'lumotlar bazasi me'morchiligi."
+      },
+      {
+        "title": "AI Integratsiyasi",
+        "description": "Biznes jarayonlarini avtomatlashtirish uchun OpenAI, Anthropic va LLM modellarini tizimga mukammal integratsiya qilish."
+      }
+    ]
+  },
+  "Testimonials": {
+    "title": "Tavsiyalar",
+    "subtitle": "Mijozlar va hamkasblarning fikrlari",
+    "items": [
+      {
+        "quote": "Nurbek loyihamizni kutilganidan ancha yuqori darajada topshirdi. Uning dizaynga bo'lgan e'tibori va kod sifati juda ajoyib. Haqiqiy professional!",
+        "author": "Aleksandr Ivanov",
+        "role": "CEO, FinTech Labs"
+      },
+      {
+        "quote": "Next.js va backend arxitekturasini tushunishi juda yuqori darajada. Murakkab to'lov tizimlari va animatsiyalarni osonlikcha joriy qildi.",
+        "author": "Elena Smirnova",
+        "role": "Mahsulot rahbari, Creative Studio"
+      }
+    ]
+  },
+  "Blog": {
+    "title": "Blog",
+    "subtitle": "Texnologiyalar va dasturlash haqida maqolalarim",
+    "search": "Maqolalarni qidirish...",
+    "categories": "Kategoriyalar",
+    "readTime": "daqiqa o'qish",
+    "tags": "Teglar",
+    "all": "Barchasi",
+    "posts": {
+      "1": {
+        "title": "Next.js 15 da Renderni Optimallashtirish va Premium Animatsiyalar",
+        "excerpt": "Sayt yuklanishini tezlashtirish va foydalanuvchi tajribasini oshirish uchun Framer Motion va GSAP kutubxonalarini to'g'ri integratsiya qilish.",
+        "content": "# Next.js 15 da Renderni Optimallashtirish\n\nVeb ilovangiz unumdorligini 100 ballga yetkazish faqat kodni kichraytirish emas, balki server va klient renderlarini to'g'ri muvozanatlashdir.\n\n## 1. Server Components foydalari\nReact Server Components (RSC) yordamida brauzerga yuklanadigan JavaScript hajmini sezilarli darajada kamaytirish mumkin. Faqatgina dinamik interaktiv bo'lgan qismlarnigina `'use client'` direktivasi orqali ajratish lozim.\n\n## 2. Framer Motion va dynamic import\nKatta animatsiya kutubxonalarini dynamic import yordamida yuklash sahifa birinchi ochilishidagi CLS (Cumulative Layout Shift) ko'rsatkichini yaxshilaydi:\n\n```typescript\nimport dynamic from 'next/dynamic';\nconst MotionDiv = dynamic(() => import('framer-motion').then(mod => mod.motion.div), { ssr: false });\n```\n\nBu usul sahifa yuklanish tezligini oshiradi va Lighthouse reytingini eng yuqori darajaga olib chiqadi."
+      },
+      "2": {
+        "title": "FastAPI va PostgreSQL bilan Yuqori Yuklamali API Tizimlar Qurish",
+        "excerpt": "Kengaytiriladigan mikroservis arxitekturasi yaratish, kesh-tizimlari va ACID tranzaksiyalarini ta'minlash yo'llari.",
+        "content": "# FastAPI va PostgreSQL bilan Kengaytiriladigan Tizimlar\n\nMa'lumotlar bazasini to'g'ri loyihalash backend tizimlarining asosi hisoblanadi.\n\n## Kesh tizimi (Redis)\nDinamik ma'lumotlarni so'rashda ma'lumotlar bazasiga bo'lgan yuklamani kamaytirish uchun Redis keshidan foydalanish zarur. Bu response vaqtini 200ms dan 5ms gacha kamaytiradi.\n\n## Pooling\nPostgreSQL ulanishlar pulini (connection pooling) sozlash orqali bir vaqtning o'zida minglab so'rovlarni xatoliklarsiz qayta ishlash mumkin."
+      }
+    }
+  },
+  "GitHub": {
+    "title": "GitHub Faoliyati",
+    "subtitle": "Mening ochiq manbali kodlarim va omborlarim",
+    "stats": "Statistika",
+    "repos": "Omborlar",
+    "commits": "Kommitlar",
+    "stars": "Yulduzchalar",
+    "languages": "Tillar",
+    "contributions": "Hissa qo'shish grafigi",
+    "pinned": "Tanlangan loyihalar"
+  },
+  "Contact": {
+    "title": "Aloqa",
+    "subtitle": "Keling, ajoyib loyiha ustida birga ishlaymiz!",
+    "description": "Loyihangiz bormi yoki shunchaki suhbatlashmoqchimisiz? Quyidagi shakl orqali menga xabar yo'llang. Tez orada javob beraman.",
+    "form": {
+      "name": "Ismingiz",
+      "email": "Email manzilingiz",
+      "subject": "Mavzu",
+      "message": "Xabaringiz",
+      "submit": "Xabarni yuborish",
+      "sending": "Yuborilmoqda...",
+      "success": "Xabar muvaffaqiyatli yuborildi! Tez orada siz bilan bog'lanaman.",
+      "error": "Xatolik yuz berdi. Iltimos, keyinroq qayta urunib ko'ring."
+    }
+  },
+  "Footer": {
+    "copyright": "Barcha huquqlar himoyalangan.",
+    "madeWith": "bilan yaratildi"
+  },
+  "CV": {
+    "title": "Rezyume | Nurbek Burkhanoff",
+    "print": "Chop etish / PDF ko'rinishda saqlash",
+    "personalInfo": "Shaxsiy ma'lumotlar",
+    "aboutMe": "Men haqimda",
+    "skills": "Texnik ko'nikmalar",
+    "projects": "Asosiy loyihalar",
+    "strengths": "Kuchli tomonlar",
+    "languages": "Tillar",
+    "goals": "Karyera maqsadi",
+    "interests": "Qiziqishlar",
+    "langList": {
+      "uz": "O'zbek — Ona tili",
+      "ru": "Rus — Erkin",
+      "en": "Ingliz — Texnik daraja"
+    },
+    "aboutContent": "Frontend va Full Stack Web Developer bo'lish yo'lida faol rivojlanayotgan dasturchiman. Zamonaviy web texnologiyalar, UI/UX dizayn, sun'iy intellekt va avtomatlashtirish yechimlariga katta qiziqaman. Murakkab loyihalarni noldan yaratish, mavjud tizimlarni optimallashtirish va foydalanuvchi uchun qulay interfeys ishlab chiqish ustida ishlayman. Yangi texnologiyalarni tez o'rganaman va doim kod sifati hamda dizayn sifatini yaxshilashga intilaman. Anime streaming platformalari, AI servislar va zamonaviy web ilovalar yaratish bo'yicha shaxsiy loyihalar ustida ishlayman.",
+    "goalContent": "Professional Frontend yoki Full Stack Developer sifatida xalqaro jamoada ishlash, yuqori sifatli web platformalar yaratish hamda AI va zamonaviy web texnologiyalar yordamida millionlab foydalanuvchilarga xizmat qiladigan mahsulotlar ishlab chiqish.",
+    "addressValue": "Yekaterinburg, Rossiya",
+    "projectList": [
+      {
+        "title": "Anime Streaming Platform",
+        "description": "Zamonaviy anime platformasi. Next.js asosida ishlab chiqilgan, FastAPI backend, Video Player integratsiyasi, API integratsiyasi, Qidiruv tizimi, Janrlar, Responsive dizayn, Dark/Light Mode."
+      },
+      {
+        "title": "Portfolio Website",
+        "description": "Zamonaviy portfolio. Minimalistik UI, Responsive dizayn, Animatsiyalar, Ko'p tilli interfeys."
+      },
+      {
+        "title": "AI Integrations",
+        "description": "AI yordamida avtomatlashtirish. Prompt Engineering, API integratsiyasi, AI workflow yaratish."
+      }
+    ]
+  }
+}
